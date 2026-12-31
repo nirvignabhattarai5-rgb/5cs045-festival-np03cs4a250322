@@ -1,0 +1,14 @@
+body{
+	background-color: darkgrey;
+
+}
+.container{
+	display: flex;
+	flex-direction: column;
+	background-color: whitesmoke;
+	
+}
+.card{
+	padding: 2px;
+	margin: 10px;
+}
